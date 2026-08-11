@@ -1,0 +1,644 @@
+@import "tailwindcss";
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Custom CSS */
+
+body {
+    background: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fix Tailwind collapse utility conflict with Bootstrap navbar */
+.navbar .collapse {
+    visibility: visible;
+}
+
+/* =========================================
+   Rhombix Social Network
+   Global Responsive Design
+   ========================================= */
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Images and videos should never overflow */
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive containers */
+.container {
+    width: 100%;
+}
+
+/* Mobile devices */
+@media (max-width: 767.98px) {
+
+    main.py-4 {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }
+
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    h4 {
+        font-size: 1.15rem;
+    }
+
+    h5 {
+        font-size: 1rem;
+    }
+
+    /* Cards */
+    .card-body {
+        padding: 1rem !important;
+    }
+
+    /* Buttons */
+    .btn {
+        white-space: normal;
+    }
+
+    /* Forms */
+    input,
+    textarea,
+    select {
+        max-width: 100%;
+    }
+
+    /* Long text */
+    .text-break {
+        word-break: break-word;
+    }
+}
+
+
+/* Small mobile devices */
+@media (max-width: 575.98px) {
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .card {
+        border-radius: 10px;
+    }
+
+    .card-body {
+        padding: 0.9rem !important;
+    }
+
+    .btn-sm {
+        padding: 0.35rem 0.6rem;
+        font-size: 0.85rem;
+    }
+
+}
+
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+}
+
+/* =========================================
+   RHOMBIX SOCIAL - WELCOME PAGE
+   ========================================= */
+
+.welcome-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(13, 110, 253, 0.12), transparent 30%),
+        radial-gradient(circle at 10% 80%, rgba(111, 66, 193, 0.10), transparent 30%),
+        #f8fafc;
+    color: #172033;
+}
+
+
+/* Container */
+
+.welcome-container {
+    width: min(1180px, 92%);
+    margin: 0 auto;
+}
+
+
+/* Navbar */
+
+.welcome-navbar {
+    padding: 20px 0;
+    background: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid #e8edf5;
+    backdrop-filter: blur(12px);
+}
+
+.welcome-navbar .welcome-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* Logo */
+
+.welcome-logo {
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #172033;
+    letter-spacing: -0.5px;
+}
+
+.welcome-logo span {
+    color: #0d6efd;
+}
+
+
+/* Navigation buttons */
+
+.welcome-nav-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.welcome-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 22px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.welcome-btn-outline {
+    color: #172033;
+    border: 1px solid #d8dfeb;
+    background: white;
+}
+
+.welcome-btn-outline:hover {
+    background: #f1f5f9;
+}
+
+.welcome-btn-primary {
+    color: white;
+    background: #0d6efd;
+    border: 1px solid #0d6efd;
+}
+
+.welcome-btn-primary:hover {
+    background: #0b5ed7;
+    color: white;
+}
+
+
+/* Hero */
+
+.welcome-hero {
+    padding: 80px 0 90px;
+}
+
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+
+/* Content */
+
+.welcome-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+    background: #e9f2ff;
+    color: #0d6efd;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.welcome-content h1 {
+    margin: 0 0 22px;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.welcome-content h1 span {
+    display: block;
+    color: #0d6efd;
+}
+
+.welcome-content > p {
+    max-width: 570px;
+    margin-bottom: 30px;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* Actions */
+
+.welcome-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.welcome-main-btn,
+.welcome-secondary-btn {
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.welcome-main-btn {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    padding: 14px 23px;
+    border-radius: 10px;
+    background: #0d6efd;
+    color: white;
+    box-shadow: 0 10px 25px rgba(13, 110, 253, 0.22);
+    transition: 0.2s ease;
+}
+
+.welcome-main-btn:hover {
+    background: #0b5ed7;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.welcome-secondary-btn {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.welcome-secondary-btn:hover {
+    color: #0d6efd;
+}
+
+
+/* Features */
+
+.welcome-features {
+    display: flex;
+    gap: 28px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.welcome-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.08);
+}
+
+.welcome-feature strong,
+.welcome-feature small {
+    display: block;
+}
+
+.welcome-feature strong {
+    font-size: 14px;
+}
+
+.welcome-feature small {
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+
+/* Right Visual */
+
+.welcome-visual {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Main social card */
+
+.social-card {
+    width: min(430px, 90%);
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5eaf1;
+    border-radius: 18px;
+    box-shadow: 0 25px 70px rgba(15, 23, 42, 0.13);
+}
+
+.social-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-card-header strong,
+.social-card-header small {
+    display: block;
+}
+
+.social-card-header strong {
+    font-size: 14px;
+}
+
+.social-card-header small {
+    margin-top: 3px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.dots {
+    margin-left: auto;
+    color: #94a3b8;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-weight: 800;
+}
+
+.avatar-blue {
+    background: #0d6efd;
+}
+
+.avatar-purple {
+    background: #6f42c1;
+}
+
+.social-post-text {
+    margin: 24px 0 18px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.social-post-image {
+    height: 190px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background:
+        linear-gradient(135deg, #e9f2ff, #f2eaff);
+    color: #0d6efd;
+    text-align: center;
+}
+
+.social-post-image span {
+    font-size: 45px;
+}
+
+.social-post-image strong {
+    font-size: 17px;
+}
+
+.social-actions {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 18px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* Floating cards */
+
+.floating-card {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: white;
+    border: 1px solid #e7ebf2;
+    border-radius: 13px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.12);
+}
+
+.floating-card strong,
+.floating-card p {
+    display: block;
+    margin: 0;
+}
+
+.floating-card strong {
+    font-size: 13px;
+}
+
+.floating-card p {
+    margin-top: 3px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.notification-card {
+    top: 70px;
+    right: 0;
+}
+
+.notification-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #ffe8eb;
+}
+
+.friend-card {
+    bottom: 70px;
+    left: 0;
+}
+
+.online-dot {
+    width: 9px;
+    height: 9px;
+    margin-left: 10px;
+    border-radius: 50%;
+    background: #20c997;
+}
+
+
+/* Footer */
+
+.welcome-footer {
+    padding: 22px 0;
+    border-top: 1px solid #e8edf5;
+    background: white;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.welcome-footer .welcome-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 991.98px) {
+
+    .welcome-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .welcome-content {
+        text-align: center;
+    }
+
+    .welcome-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .welcome-actions,
+    .welcome-features {
+        justify-content: center;
+    }
+
+    .welcome-visual {
+        min-height: 470px;
+    }
+
+}
+
+
+@media (max-width: 575.98px) {
+
+    .welcome-navbar {
+        padding: 15px 0;
+    }
+
+    .welcome-logo {
+        font-size: 21px;
+    }
+
+    .welcome-nav-buttons {
+        gap: 6px;
+    }
+
+    .welcome-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .welcome-hero {
+        padding: 45px 0 55px;
+    }
+
+    .welcome-content h1 {
+        font-size: 39px;
+        letter-spacing: -1.5px;
+    }
+
+    .welcome-content > p {
+        font-size: 15px;
+    }
+
+    .welcome-features {
+        gap: 18px;
+    }
+
+    .welcome-feature {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .welcome-visual {
+        min-height: 410px;
+    }
+
+    .social-card {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .social-post-image {
+        height: 150px;
+    }
+
+    .floating-card {
+        padding: 10px;
+    }
+
+    .notification-card {
+        top: 5px;
+        right: -5px;
+    }
+
+    .friend-card {
+        bottom: 5px;
+        left: -5px;
+    }
+
+    .welcome-footer .welcome-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 7px;
+    }
+
+}
