@@ -1,59 +1,89 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Rhombix Social Network
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A full-stack social networking web application built with Laravel, MySQL, Bootstrap, and Laravel Reverb.
 
-## About Laravel
+Rhombix Social Network allows users to create accounts, manage profiles, connect with other users, create posts, like and comment on posts, send and manage friend requests, and receive real-time notifications.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Features
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- User registration and authentication
+- User profile management
+- Profile privacy settings
+- Create and manage posts
+- Like and unlike posts
+- Comment on posts
+- Like notifications
+- Comment notifications
+- Send friend requests
+- Accept or reject friend requests
+- Friend management
+- Friend request notifications
+- Friend accepted notifications
+- Notification center
+- Unread notification badge
+- Real-time notifications using Laravel Reverb
+- Browser alerts for real-time notifications
+- Responsive Bootstrap-based interface
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🛠️ Technologies Used
 
-## Learning Laravel
+- PHP 8.2
+- Laravel 12
+- MySQL
+- Bootstrap
+- JavaScript
+- Laravel Echo
+- Laravel Reverb
+- Vite
+- Axios
+- Blade Templates
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## 📌 Main Modules
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Authentication
+Users can register, log in, and log out securely.
 
-## Laravel Sponsors
+### Profile
+Users can:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- View their profile
+- Edit their name and email
+- Manage profile privacy
 
-### Premium Partners
+### Posts
+Users can create posts and interact with posts through:
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- Likes
+- Comments
 
-## Contributing
+### Friends
+Users can:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- Find other users
+- Send friend requests
+- Accept requests
+- Reject requests
+- View their friends
 
-## Code of Conduct
+### Notifications
+The application supports notifications for:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- Friend requests
+- Accepted friend requests
+- Post likes
+- Post comments
 
-## Security Vulnerabilities
+Notifications are stored in the database and real-time notification delivery is handled using Laravel Reverb.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## ⚡ Real-Time Features
 
-## License
+Laravel Reverb and Laravel Echo are used to provide real-time notification functionality.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The application can display notifications without requiring the user to manually refresh the page.
+
+## 💻 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/rhombixsocialnetwork_tasks.git
